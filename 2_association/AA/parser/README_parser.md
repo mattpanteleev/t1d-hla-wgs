@@ -22,7 +22,7 @@ pip install -r requirements.txt
 Run from the repository root:
 
 ```bash
-python -m AA_parser.hla_aa_encoder \
+python hla_aa_encoder \
     --input data/cohort.tsv \
     --significant data/residue_targets.xlsx \
     --alignments data/imgt_alignments \
