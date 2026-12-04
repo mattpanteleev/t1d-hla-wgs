@@ -1,14 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-if [[ $# -lt 1 || $# -gt 2 ]]; then
-    printf 'Usage: bash %s OUTPUT_DIR [INPUT_DIR]\n' "${0##*/}" >&2
+if [[ $# -ne 2 ]]; then
+    printf 'Usage: bash %s OUTPUT_DIR INPUT_DIR\n' "${0##*/}" >&2
     exit 2
 fi
 
-here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 out_dir="$1"
-input_dir="${2:-$here/../data/plink}"
+input_dir="$2"
 
 command -v plink2 >/dev/null || { printf 'Error: plink2 not found in PATH.\n' >&2; exit 1; }
 

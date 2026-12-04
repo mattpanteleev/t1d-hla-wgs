@@ -16,8 +16,8 @@ MARKER = re.compile(r"(?:DQA1|DQB1|DRB1|DPB1)_-?[1-9]\d*_[ACDEFGHIKLMNPQRSTVWY]"
 
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from AA_conditional_analysis.association_models import bh, fit_firth
-from AA_conditional_analysis.bigdawg_phase import bigdawg_covariates, read_phased_haplotypes
+from conditional_analysis.association_models import bh, fit_firth
+from conditional_analysis.bigdawg_phase import bigdawg_covariates, read_phased_haplotypes
 
 
 def load_tsv(path):

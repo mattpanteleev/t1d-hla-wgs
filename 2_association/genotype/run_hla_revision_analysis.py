@@ -21,9 +21,9 @@ from statsmodels.tools.sm_exceptions import (
 
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from genotype_assos.association_models import bh, fit_firth
-from genotype_assos.bigdawg_phase import HAP_COLUMNS, PHASE_LOCI as CLASSII, bigdawg_covariates, read_phased_haplotypes
-from genotype_assos.config import (
+from genotype.association_models import bh, fit_firth
+from genotype.bigdawg_phase import HAP_COLUMNS, PHASE_LOCI as CLASSII, bigdawg_covariates, read_phased_haplotypes
+from genotype.config import (
     ALPHA, COVARIATES, DR4_DQ8, DR4_DQ8_SUBGROUP,
     EXPECTED_CASES, EXPECTED_CONTROLS, FREQ_MIN, FREQ_TAG, LOCI,
     LOGIT_SE_MAX, MDES_CONTROL_FREQS, MDES_POWER, MISSING,
